@@ -9,5 +9,5 @@ name = "_sfhmm_ext"
 crate-type = ["cdylib"]
 
 [dependencies]
-pyo3 = "0.26.0"
-numpy = "0.26.0"
+pyo3 = "0.30.1"
+numpy = "0.30.1"
